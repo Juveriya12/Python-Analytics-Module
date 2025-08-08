@@ -1,0 +1,6 @@
+matplotlib
+pandas
+numpy
+ipykernel
+scikit-learn
+
